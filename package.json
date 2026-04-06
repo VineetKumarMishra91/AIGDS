@@ -1,0 +1,12 @@
+{
+  "name": "aigrid-system",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "npm run install-all",
+    "install-all": "npm.cmd install --prefix backend && npm.cmd install --prefix frontend",
+    "start": "concurrently \"npm.cmd start --prefix backend\" \"npm.cmd run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
